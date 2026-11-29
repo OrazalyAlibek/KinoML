@@ -1,0 +1,15 @@
+[project]
+name = "kinomaniak"
+version = "0.1.0"
+description = "Киноманьяк: подбор фильмов из каталога с помощью LLM и строгой проверкой ответа"
+requires-python = ">=3.12"
+dependencies = [
+    "openai>=1.50.0",
+    "pydantic>=2.0.0",
+    "pytest>=8.0.0",
+    "python-dotenv>=1.0.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
